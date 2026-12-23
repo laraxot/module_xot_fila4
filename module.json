@@ -1,8 +1,19 @@
 {
     "name": "Xot",
     "alias": "xot",
-    "description": "Modulo base che fornisce funzionalità core e strutture fondamentali per gli altri moduli",
-    "keywords": ["core", "base", "foundation", "structure"],
+    "description": "Modulo Xot fila4, cuore di Laraxot: classi base, provider e convenzioni per tutti i moduli. Successore: module_xot_fila5.",
+    "keywords": [
+        "laraxot",
+        "laravel",
+        "laravel-module",
+        "nwidart",
+        "filament",
+        "livewire",
+        "architecture",
+        "foundation",
+        "php",
+        "legacy"
+    ],
     "priority": 2,
     "active": 1,
     "order": 2,

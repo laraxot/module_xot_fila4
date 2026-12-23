@@ -448,3 +448,9 @@ Questo progetto è distribuito sotto la licenza MIT. Vedi il file [LICENSE](LICE
   <br>
   <em>Costruito con ❤️ per la comunità Laravel</em>
 </div>
+
+## Confini
+Legacy fila4, cuore Laraxot (classi base, provider, convenzioni); successore module_xot_fila5.
+
+## Documentazione
+Manuali per tipo di utente in [`docs/manuals/`](docs/manuals/).
